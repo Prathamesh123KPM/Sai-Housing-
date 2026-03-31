@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Housing | Trusted Real Estate in Saphale</title>
+  <meta name="description"
+    content="Find your dream home with Sai Housing in Saphale, Palghar. Trusted builders and consultants." />
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              50: '#f2f4f8',
+              100: '#e5e8f1',
+              200: '#bfc6dc',
+              300: '#99a4c7',
+              400: '#4d609d',
+              500: '#131939', // Base requested color
+              600: '#111733',
+              700: '#0e132b',
+              800: '#0b0f22',
+              900: '#090c1c',
+            },
+            accent: {
+              500: '#10b981', // Keeping a touch of emerald for accents/success states
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom scrollbar for better aesthetics */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #131939;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0b0f22;
+    }
+
+    /* Blog Content Custom Styles */
+    .prose .info-box {
+      margin-top: 2rem;
+      margin-bottom: 2rem;
+      background-color: #f8fafc;
+      border-right: 1px solid #e2e8f0;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .prose .highlight-quote {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .prose .highlight-quote::before {
+      content: '"';
+      position: absolute;
+      top: -10px;
+      left: 0;
+      font-size: 80px;
+      opacity: 0.05;
+      font-serif: serif;
+    }
+  </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
